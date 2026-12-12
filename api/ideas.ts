@@ -188,6 +188,10 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
       submittedAt,
     });
   } catch (err) {
+    if (err instanceof SyntaxError) {
+      sendJson(res, 400, { success: false, error: 'Invalid JSON request body.' });
+      return;
+    }
     if (err instanceof Error && err.message === 'PAYLOAD_TOO_LARGE') {
       sendJson(res, 413, { success: false, error: 'Submission payload is too large.' });
       return;
