@@ -1,0 +1,6 @@
+{
+  "name": "Eluru Entrepreneur Club (EEC)",
+  "description": "Dream Meets Opportunities. A growing entrepreneurial community in Eluru nurturing aspiring founders, student innovators, and startup ideas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

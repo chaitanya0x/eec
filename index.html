@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/entreprenuer_586f0da3.jpeg" />
+    <title>Eluru Entrepreneur Club (EEC) – Dream Meets Opportunities</title>
+    <meta
+      name="description"
+      content="A growing entrepreneurial community in Eluru nurturing aspiring entrepreneurs and student founders. Share your startup idea and connect with EEC."
+    />
+    <meta
+      name="keywords"
+      content="Eluru Entrepreneur Club, EEC, Eluru startups, student founders Eluru, entrepreneurship community Andhra Pradesh, business ideas Eluru"
+    />
+    <meta name="theme-color" content="#0B1120" />
+
+    <!-- Sync saved theme before first paint to prevent flicker -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('eec-theme');
+          var isDark = saved ? saved === 'dark' : true;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Eluru Entrepreneur Club" />
+    <meta property="og:title" content="Eluru Entrepreneur Club (EEC) – Dream Meets Opportunities" />
+    <meta
+      property="og:description"
+      content="Nurturing entrepreneurs and aspiring student founders in Eluru. Share your vision, meet like-minded thinkers, and explore opportunities with EEC."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Eluru Entrepreneur Club (EEC) – Dream Meets Opportunities" />
+    <meta
+      name="twitter:description"
+      content="Nurturing entrepreneurs and aspiring student founders in Eluru. Share your vision and connect with EEC."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Eluru Entrepreneur Club",
+        "alternateName": "EEC",
+        "slogan": "Dream Meets Opportunities.",
+        "description": "A growing entrepreneurial community created to bring together aspiring entrepreneurs, student founders, and innovative thinkers in Eluru.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Eluru",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://www.instagram.com/eluru_entrepreneur_club_2026/"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#0B1120] dark:text-slate-100 antialiased selection:bg-blue-500/25 selection:text-slate-900 dark:selection:text-white overflow-x-hidden transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
