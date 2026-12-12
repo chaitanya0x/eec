@@ -53,7 +53,7 @@ export default function ContactSection() {
               >
                 <span className="w-full h-full inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-[10.5px] bg-white dark:bg-[#0F172A]/95 group-hover:bg-slate-50 dark:group-hover:bg-[#131C31] text-sm font-semibold tracking-wide text-slate-900 dark:text-white transition-colors duration-200">
                   <Instagram className="w-4 h-4 text-pink-600 dark:text-pink-400 shrink-0" aria-hidden="true" />
-                  <span>CHAT WITH US</span>
+                  <span>CHAT WITH US ON INSTAGRAM</span>
                   <ArrowUpRight className="w-4 h-4 text-slate-500 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                 </span>
               </a>

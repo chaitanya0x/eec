@@ -21,6 +21,14 @@ function sendJson(res: ServerResponse, status: number, body: unknown) {
 }
 
 async function readJsonBody(req: IncomingMessage): Promise<unknown> {
+  const maybeReq = req as IncomingMessage & { body?: unknown };
+  if (maybeReq.body !== undefined) {
+    if (typeof maybeReq.body === 'string') {
+      return maybeReq.body ? JSON.parse(maybeReq.body) : {};
+    }
+    return maybeReq.body;
+  }
+
   const chunks: Buffer[] = [];
   let totalSize = 0;
   for await (const chunk of req) {
